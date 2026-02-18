@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Dishes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #d0b200;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .menu-item h3 {
+            color: #d0b200;
+        }
+        .menu-item p {
+            color: #555;
+        }
+        .image{
+            width: 30%;
+            height: 50%;
+        }
+        .custom-outline-button {
+  color: #d0b200;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d0b200;
+  border-radius: 8px;
+}
+.custom-button{
+    color: white;
+  background-color: #d0b200;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Main Dishes</h1>
+        <div class="menu">
+            <div class="menu-item">
+                <img class="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3EFVWbCjZspH9FKSvXOxyK3OexhjlM5Hn6A&s" alt="Veg Dum Biryani">
+                <h3>Veg Dum Biryani</h3>
+                <p>To make vegetable dum biryani flavorful and delicious use the best quality aged basmati rice, premium quality spices, masala powder and fresh herbs.</p>
+                <a href="cart.html?name=Veg%20Dum%20Briyani&price=290&description=To%20make%20vegetable%20dum%20biryani%20flavorful%20and%20delicious%20use%20the%20best%20quality%20aged%20basmati%20rice,%20premium%20quality%20spices,%20masala%20powder%20and%20fresh%20herbs.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://static.toiimg.com/thumb/54289752.cms?imgsize=495844&width=800&height=800" alt="Masala Dosa">
+                <h3>Masala Dosa</h3>
+                <p>South Indian breakfast dish of a crispy, fermented crepe stuffed with spiced potatoes, onions, and other ingredients.</p>
+                <a href="cart.html?name=Masala%20Dosa&price=290&description=South%20Indian%20breakfast%20dish%20of%20a%20crispy,%20fermented%20crepe%20stuffed%20with%20spiced%20potatoes,%20onions,%20and%20other%20ingredients.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://static.toiimg.com/thumb/54308405.cms?imgsize=510571&width=800&height=800" alt="Chicken Dum Briyani">
+                <h3>Chicken Dum Briyani</h3>
+                <p> This recipe yields very aromatic biryani rice with delicious, soft tender & succulent chicken with bursting flavors.</p>
+                <a href="cart.html?name=Chicken%20Dum%20Briyani&price=290&description=This%20recipe%20yields%20very%20aromatic%20biryani%20rice%20with%20delicious,%20soft%20tender%20&%20succulent%20chicken%20with%20bursting%20flavors.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://foxeslovelemons.com/wp-content/uploads/2023/06/Chicken-Shawarma-8.jpg" alt="Chicken Shawarma">
+                <h3>Chicken Shawarma</h3>
+                <p>Marinate the chicken overnight to infuse it with a mixture of shawarma spices, and then roast it in the oven until it's tender, juicy perfection.</p>
+                <a href="cart.html?name=Chicken%20Shawarma&price=290&description=Marinate%20the%20chicken%20overnight%20to%20infuse%20it%20with%20a%20mixture%20of%20shawarma%20spices,%20and%20then%20roast%20it%20in%20the%20oven%20until%20it's%20tender,%20juicy%20perfection.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex flex-row justify-content-center">
+        <a href="def.html"><button class="custom-button">Go Back</button></a>
+    </div>
+</body>
+</html>

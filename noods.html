@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noodles Dishes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #d0b200;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .menu-item h3 {
+            color: #d0b200;
+        }
+        .menu-item p {
+            color: #555;
+        }
+        .image{
+            width: 30%;
+            height: 50%;
+        }
+        .custom-outline-button {
+  color: #d0b200;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d0b200;
+  border-radius: 8px;
+}
+.custom-button{
+    color: white;
+  background-color: #d0b200;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Noodles Dishes</h1>
+        <div class="menu">
+            <div class="menu-item">
+                <img class="image" src="https://images.getrecipekit.com/20221130023757-untitled-design-12-3.png?aspect_ratio=16:9&quality=90&" alt="Chow mein">
+                <h3>Chow mein</h3>
+                <p>A great Chow Mein comes down to the sauce, made of soy sauce, oyster sauce, sesame oil, sugar and cornstarch for thickening.</p>
+                <a href="cart.html?name=Chow%20Mein&price=290&description=A%20great%20Chow%20Mein%20comes%20down%20to%20the%20sauce,%20made%20of%20soy%20sauce,%20oyster%20sauce,%20sesame%20oil,%20sugar%20and%20cornstarch%20for%20thickening.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3dRR2pGkX58t4PGi0HiBxwBL0dr0Kcc-S5Q&s" alt="Hakka noodles">
+                <h3>Hakka noodles</h3>
+                <p>Hakka noodles are thin, flat, springy noodles made from wheat or rice flour. They are an Indo-Chinese dish that are boiled and then stir-fried with vegetables and sauces.</p>
+                <a href="cart.html?name=Hakka%20Noodles&price=290&description=Hakka%20noodles%20are%20thin,%20flat,%20springy%20noodles%20made%20from%20wheat%20or%20rice%20flour.%20They%20are%20an%20Indo-Chinese%20dish%20that%20are%20boiled%20and%20then%20stir-fried%20with%20vegetables%20and%20sauces.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-CupzEagol4OmdJOUzFH1aGvGrs-aAmkylw&s" alt="Ramen">
+                <h3>Ramen</h3>
+                <p> Japanese noodle soup, with a combination of a rich flavoured broth, one of a variety of types of noodle and a selection of meats or vegetables, often topped with a boiled egg.</p>
+                <a href="cart.html?name=Ramen%20Noodles&price=290&description=Japanese%20noodle%20soup,%20with%20a%20combination%20of%20a%20rich%20flavoured%20broth,%20one%20of%20a%20variety%20of%20types%20of%20noodle%20and%20a%20selection%20of%20meats%20or%20vegetables,%20often%20topped%20with%20a%20boiled%20egg.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://hot-thai-kitchen.com/wp-content/uploads/2021/11/chili-garlic-noodles-blog.jpg" alt="Chilli Garlic Noodles">
+                <h3>Chilli Garlic Noodles</h3>
+                <p>This Asian Chinese-style garlic noodles recipe includes noodles cooked with dry red chilies and red chili sauce for a vibrant, lightly spicy dish.</p>
+                <a href="cart.html?name=Chilli%20Garlic%20Noodles&price=290&description=This%20Asian%20Chinese-style%20garlic%20noodles%20recipe%20includes%20noodles%20cooked%20with%20dry%20red%20chilies%20and%20red%20chili%20sauce%20for%20a%20vibrant,%20lightly%20spicy%20dish.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex flex-row justify-content-center">
+        <a href="def.html"><button class="custom-button">Go Back</button></a>
+    </div>
+</body>
+</html>

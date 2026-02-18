@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Confirm Room Booking</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      padding: 20px;
+    }
+
+    .booking-container {
+      max-width: 500px;
+      margin: auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #a62424;
+    }
+
+    input[type="text"],
+    input[type="date"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .counter-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 10px 0;
+    }
+
+    .counter {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .counter button {
+      padding: 5px 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      background-color: #a62424;
+      color: white;
+      cursor: pointer;
+    }
+
+    .btn {
+      width: 48%;
+      padding: 10px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .book-btn {
+      background-color: #28a745;
+    }
+
+    .back-btn {
+      background-color: #6c757d;
+    }
+
+    .result-message {
+      text-align: center;
+      margin-top: 20px;
+      font-weight: bold;
+      font-size: 18px;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="booking-container">
+    <h2>Room Booking</h2>
+    <input type="text" id="name" placeholder="Name" />
+    <input type="text" id="age" placeholder="Age" />
+
+    <div class="counter-container">
+      <label>Adults:</label>
+      <div class="counter">
+        <button onclick="decrease('adults')">-</button>
+        <span id="adults-count">0</span>
+        <button onclick="increase('adults')">+</button>
+      </div>
+    </div>
+
+    <div class="counter-container">
+      <label>Children:</label>
+      <div class="counter">
+        <button onclick="decrease('children')">-</button>
+        <span id="children-count">0</span>
+        <button onclick="increase('children')">+</button>
+      </div>
+    </div>
+
+    <input type="date" id="from-date" placeholder="From Date" />
+    <input type="date" id="to-date" placeholder="To Date" />
+    <input type="text" id="contact" placeholder="Contact Number" />
+
+    <div style="display: flex; justify-content: space-between;">
+      <button class="btn back-btn" onclick="window.location.href='rooms.html'">Back</button>
+      <button class="btn book-btn" onclick="bookRoom()">Book</button>
+    </div>
+
+    <div class="result-message" id="result-message"></div>
+  </div>
+
+  <script>
+    let adults = 0, children = 0;
+
+    function increase(type) {
+      if (type === 'adults' && adults < 2) {
+        adults++;
+        document.getElementById('adults-count').textContent = adults;
+      }
+      if (type === 'children' && children < 2) {
+        children++;
+        document.getElementById('children-count').textContent = children;
+      }
+    }
+
+    function decrease(type) {
+      if (type === 'adults' && adults > 0) {
+        adults--;
+        document.getElementById('adults-count').textContent = adults;
+      }
+      if (type === 'children' && children > 0) {
+        children--;
+        document.getElementById('children-count').textContent = children;
+      }
+    }
+
+    function bookRoom() {
+      const name = document.getElementById("name").value.trim();
+      const age = document.getElementById("age").value.trim();
+      const from = document.getElementById("from-date").value;
+      const to = document.getElementById("to-date").value;
+      const contact = document.getElementById("contact").value.trim();
+      const result = document.getElementById("result-message");
+
+      if (!name || !age || !from || !to || !contact || adults === 0) {
+        alert("Please fill in all fields and select at least one adult.");
+        return;
+      }
+
+      result.textContent = "Booking Successful!";
+    }
+  </script>
+
+</body>
+</html>

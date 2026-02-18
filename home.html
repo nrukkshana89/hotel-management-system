@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+
+  <title>AestherStays | Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+    }
+    .food-munch-logo {
+        width: 20%;
+    }
+    button {
+  color: white;
+  background-color: #d0b200;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #fff;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    .navbar a {
+      text-decoration: none;
+      color: #333;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+    .hero {
+      background-image: url('https://source.unsplash.com/1600x900/?hotel,restaurant');
+      background-size: cover;
+      background-position: center;
+      color: black;
+      text-align: center;
+      padding: 8rem 2rem;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .hero button {
+      padding: 0.8rem 2rem;
+      background-color: #d4af37;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .section h2 {
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+    .footer {
+      background-color: #333;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    .room{
+        background-image: url('https://media.istockphoto.com/id/119926339/photo/resort-swimming-pool.jpg?s=612x612&w=0&k=20&c=9QtwJC2boq3GFHaeDsKytF4-CavYKQuy1jBD2IRfYKc=');
+        width: 50%;
+        background-size: cover;
+    }
+    .food{
+        background-image: url('https://restaurantindia.s3.ap-south-1.amazonaws.com/s3fs-public/2023-10/Hotel%20restaurant.jpg');
+        width: 50%;
+        background-size: cover;
+    }
+    .image1{
+        width: 30%;
+    }
+  </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="home.html">
+            <img
+              src="C:\Users\Rahul R\Pictures\HotelLogo.png"
+              class="food-munch-logo"
+            />
+          </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav ml-auto">
+          <a class="nav-link active" href="home.html">
+            Dashboard
+            <span class="sr-only">(current)</span>
+          </a>
+          <a class="nav-link" href="roombooking.html">Room Booking</a>
+          <a class="nav-link" href="abc.html">Restaurant Service </a>
+          <a class="nav-link" href="cart.html">Payment & Billing</a>
+        </div>
+      </div>
+    </nav>
+  
+  <section class="hero">
+    <h1>Welcome to AestherStays</h1>
+    <p>Experience luxury stays and gourmet dining all in one place.</p>
+  </section>
+  <div class="d-flex flex-row">
+    <section class="section room">
+        <h2 style="color: #fff;">Our Rooms</h2>
+        <p style="color: #fff;">Relax in our beautifully designed rooms with world-class amenities.</p>
+        <a href="roombooking.html"><button>Room Booking</button></a>
+      </section>
+    
+      <section class="section food">
+        <h2 style="color: #fff;">Fine Dining</h2>
+        <p style="color: #fff;">Savor exquisite culinary delights crafted by top chefs.</p>
+        <a href="abc.html"><button>Restaurant Booking</button></a>
+      </section>
+  </div>
+  
+
+  <section class="section">
+    <h2>Exclusive Offers</h2>
+    <p>Enjoy special discounts and packages tailored just for you.</p>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 AestherStays. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soups</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #d0b200;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .menu-item h3 {
+            color: #d0b200;
+        }
+        .menu-item p {
+            color: #555;
+        }
+        .image{
+            width: 30%;
+            height: 50%;
+        }
+        .custom-outline-button {
+  color: #d0b200;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d0b200;
+  border-radius: 8px;
+}
+.custom-button{
+    color: white;
+  background-color: #d0b200;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Soups</h1>
+        <div class="menu">
+            <div class="menu-item">
+                <img class="image" src="https://cdn.loveandlemons.com/wp-content/uploads/2023/01/tomato-soup-recipe.jpg" alt="Tomato soup">
+                <h3>Tomato soup</h3>
+                <p>Tomato soup is a soup with tomatoes as the primary ingredient. It can be served hot or cold, and may be made in a variety of ways.</p>
+                <a href="cart.html?name=Tomato%20Soup&price=200&description=Tomato%20soup%20is%20a%20soup%20with%20tomatoes%20as%20the%20primary%20ingredient.%20It%20can%20be%20served%20hot%20or%20cold,%20and%20may%20be%20made%20in%20a%20variety%20of%20ways.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://feelgoodfoodie.net/wp-content/uploads/2023/01/French-Onion-Soup-10.jpg" alt="French onion soup">
+                <h3>French onion soup</h3>
+                <p>This classic soup is made by caramelizing onions in butter, which are then deglazed with dry white wine and further cooked with meat.</p>
+                <a href="cart.html?name=French%20Onion%20Soup&price=230&description=This%20classic%20soup%20is%20made%20by%20caramelizing%20onions%20in%20butter,%20which%20are%20then%20deglazed%20with%20dry%20white%20wine%20and%20further%20cooked%20with%20meat.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://wellfedbaker.com/wp-content/uploads/2022/08/old-fashioned-chicken-and-rice-soup.jpg" alt="Chicken and Rice Soup">
+                <h3>Chicken and Rice Soup</h3>
+                <p> This homemade Chicken and Rice Soup has the BEST mix of simple seasonings, juicy chicken, flavorful rice, and tender vegetables.</p>
+                <a href="cart.html?name=Chicken%20and%20Rice%20Soup&price=250&description=This%20homemade%20Chicken%20and%20Rice%20Soup%20has%20the%20BEST%20mix%20of%20simple%20seasonings,%20juicy%20chicken,%20flavorful%20rice,%20and%20tender%20vegetables.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://www.simplyrecipes.com/thmb/kcYRrWND4fvAA13DHU52HN-vpec=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2014__12__cream-of-mushroom-soup-horiz-d-1600-35c4020aaa6543e7b6fcecf5e30865e0.jpg" alt="Cream of Mushroom Soup">
+                <h3>Cream of Mushroom Soup</h3>
+                <p>This naturally vegetarian dish is hearty, rich, and full of deep umami flavor. It's great topped with fresh herbs and served as a side or main dish!</p>
+                <a href="cart.html?name=Cream%20of%20Mushroom&price=290&description=This%20naturally%20vegetarian%20dish%20is%20hearty,%20rich,%20and%20full%20of%20deep%20umami%20flavor.%20It's%20great%20topped%20with%20fresh%20herbs%20and%20served%20as%20a%20side%20or%20main%20dish!">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex flex-row justify-content-center">
+        <a href="def.html"><button class="custom-button">Go Back</button></a>
+    </div>
+</body>
+</html>

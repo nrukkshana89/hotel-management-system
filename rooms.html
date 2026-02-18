@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #a6242493;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .menu-item h3 {
+            color: #a6242493;
+        }
+        .menu-item p {
+            color: #555;
+        }
+        .image{
+            width: 30%;
+            height: 50%;
+        }
+        .custom-outline-button {
+  color: #a6242493;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #a6242493;
+  border-radius: 8px;
+}
+.custom-button{
+    color: white;
+  background-color: #a6242493;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Rooms</h1>
+        <div class="menu">
+            <div class="menu-item">
+                <img class="image" src="https://lh3.googleusercontent.com/proxy/jIa647PGg2DBPDe2aBNKP84nE_OeHc-ORz9Q2NN5xb0ryN5ADhkiw5scBRMsqvEgGXaXAvtkzRWObVEBNGt1f_1q5akpFMfWxYJ7cuxCBvm2-o3FvCaVY4_rVZ9r" alt="Deluxe">
+                <h3>Deluxe</h3>
+                <p>Deluxe rooms are usually larger than their standard counterparts, may include a bathtub and a shower in the bathroom, and include more high-end amenities.</p>
+                <button class="custom-outline-button" onclick="proceedToPayment()">Book Now</button>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMV8L4URSVmw4IKQcIx6Bizc-55CCafVClZw&s" alt="King Size Bed">
+                <h3>King Size Bed</h3>
+                <p>hey are also a good option for solo travellers who prefer a more spacious bed. King beds are the largest option and offer plenty of space.</p>
+                <button class="custom-outline-button" onclick="proceedToPayment()">Book Now</button>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://tiimg.tistatic.com/fp/1/008/001/designer-6x5-feet-queen-size-teak-wooden-bed-for-home-and-hotels-581.jpg" alt="Queen Size Bed">
+                <h3>Queen Size Bed</h3>
+                <p> They are considered the most common bed size for couples in a hotel room, allowing for comfortable sleeping space for two people without taking up too much space. </p>
+                <button class="custom-outline-button" onclick="proceedToPayment()">Book Now</button>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm1g1Vvuwc_VnE66IIc9HQSOS4nl9CEj9vGg&s" alt="Supreme">
+                <h3>Supreme</h3>
+                <p>The highest level of luxury room offered by a hotel, often featuring the most spacious layout, premium amenities, exceptional views, and upgraded decor.</p>
+                <button class="custom-outline-button" onclick="proceedToPayment()">Book Now</button>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex flex-row justify-content-center">
+        <a href="roombooking.html"><button class="custom-button">Go Back</button></a>
+    </div>
+    <script>
+        function proceedToPayment() {
+            alert('Proceeding to payment');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desserts</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #d0b200;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .menu-item h3 {
+            color: #d0b200;
+        }
+        .menu-item p {
+            color: #555;
+        }
+        .image{
+            width: 30%;
+            height: 50%;
+        }
+        .custom-outline-button {
+  color: #d0b200;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d0b200;
+  border-radius: 8px;
+}
+.custom-button{
+    color: white;
+  background-color: #d0b200;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Desserts</h1>
+        <div class="menu">
+            <div class="menu-item">
+                <img class="image" src="https://www.collinsdictionary.com/images/thumb/icecream_393863953_250.jpg?version=6.0.70" alt="Ice cream">
+                <h3>Ice cream</h3>
+                <p> Ice cream is a mixture of milk, cream, sugar, and sometimes other ingredients, frozen into a soft, creamy delight using special techniques.</p>
+                <a href="cart.html?name=Ice%20Cream&price=290&description=Ice%20cream%20is%20a%20mixture%20of%20milk,%20cream,%20sugar,%20and%20sometimes%20other%20ingredients,%20frozen%20into%20a%20soft,%20creamy%20delight%20using%20special%20techniques.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://joyfoodsunshine.com/wp-content/uploads/2022/02/best-carrot-cake-recipe-9.jpg" alt="Carrot cake">
+                <h3>Carrot cake</h3>
+                <p>Carrot cake is cake that contains carrots mixed into the batter. Carrot cake. A slice of carrot cake with frosting. Type, sheet cake, layer cake, cupcake.</p>
+                <a href="cart.html?name=Carrot%20Cake&price=290&description=A%20stupidly%20easy%20pasta%20salad%20with%20pasta,%20juicy%20tomatoes,%20fresh%20mozzarella,%20red%20onion,%20salami,%20olives,%20herbs,%20and%20a%20drench%20of%20quick%20homemade%20dressing.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://www.spicebangla.com/wp-content/uploads/2024/03/Fudgy-Brownie-Recipe-1.webp" alt="Brownies">
+                <h3>Brownies</h3>
+                <p> A chocolate brownie, or simply a brownie, is a chocolate baked dessert bar. Brownies come in a variety of forms and may be either fudgy or cakey.</p>
+                <a href="cart.html?name=Brownies&price=290&description=A%20chocolate%20brownie,%20or%20simply%20a%20brownie,%20is%20a%20chocolate%20baked%20dessert%20bar.%20Brownies%20come%20in%20a%20variety%20of%20forms%20and%20may%20be%20either%20fudgy%20or%20cakey.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQcg_kpdweJVzJqzapw0s41Jpwr_wvHfOgsQ&s" alt="Cheesecake">
+                <h3>Cheesecake</h3>
+                <p>A dessert consisting of a thick, creamy filling of cheese, eggs, and sugar over a thinner crust and topped with sweet or sometimes salty items.</p>
+                <a href="cart.html?name=Cheesecake&price=290&description=A%20dessert%20consisting%20of%20a%20thick,%20creamy%20filling%20of%20cheese,%20eggs,%20and%20sugar%20over%20a%20thinner%20crust%20and%20topped%20with%20sweet%20or%20sometimes%20salty%20items.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex flex-row justify-content-center">
+        <a href="def.html"><button class="custom-button">Go Back</button></a>
+    </div>
+</body>
+</html>

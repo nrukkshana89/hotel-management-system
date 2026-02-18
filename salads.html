@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salads</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #d0b200;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .menu-item h3 {
+            color: #d0b200;
+        }
+        .menu-item p {
+            color: #555;
+        }
+        .image{
+            width: 30%;
+            height: 50%;
+        }
+        .custom-outline-button {
+  color: #d0b200;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d0b200;
+  border-radius: 8px;
+}
+.custom-button{
+    color: white;
+  background-color: #d0b200;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Salads</h1>
+        <div class="menu">
+            <div class="menu-item">
+                <img class="image" src="https://saladswithanastasia.com/wp-content/uploads/2020/05/new-french-green-salad-social-500x500.jpg" alt="Green salads">
+                <h3>Green salads</h3>
+                <p> This simple green salad recipe is healthy, refreshing, delicious, and easy to make. A perfect side dish, it pairs well with almost anything!</p>
+                <a href="cart.html"><button class="custom-outline-button" id="Green salads">Add to Cart</button></a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://tastesbetterfromscratch.com/wp-content/uploads/2023/05/Italian-Pasta-Salad-23-3.jpg" alt="Pasta salads">
+                <h3>Pasta salads</h3>
+                <p>A stupidly easy pasta salad with pasta, juicy tomatoes, fresh mozzarella, red onion, salami, olives, herbs, and a drench of quick homemade dressing.</p>
+                <a href="cart.html?name=Pasta%20Salads&price=290&description=A%20stupidly%20easy%20pasta%20salad%20with%20pasta,%20juicy%20tomatoes,%20fresh%20mozzarella,%20red%20onion,%20salami,%20olives,%20herbs,%20and%20a%20drench%20of%20quick%20homemade%20dressing.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://sailorbailey.com/wp-content/uploads/2024/02/MixedGreensKey.jpg" alt="Mixed salads">
+                <h3>Mixed salads</h3>
+                <p> This simple green salad recipe is healthy, refreshing, delicious, and easy to make. A perfect side dish, it pairs well with almost anything!</p>
+                <a href="cart.html?name=Mixed%20Salads&price=290&description=This%20simple%20green%20salad%20recipe%20is%20healthy,%20refreshing,%20delicious,%20and%20easy%20to%20make.%20A%20perfect%20side%20dish,%20it%20pairs%20well%20with%20almost%20anything!">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://www.howtocook.recipes/wp-content/uploads/2021/11/Fruit-salad-recipe.jpg" alt="Fruit salads">
+                <h3>Fruit salads</h3>
+                <p>Fruit salad is a dish consisting of various kinds of fruit, sometimes served in a liquid, either their juices or a syrup.</p>
+                <a href="cart.html?name=Fruits%20Salads&price=290&description=Fruit%20salad%20is%20a%20dish%20consisting%20of%20various%20kinds%20of%20fruit,%20sometimes%20served%20in%20a%20liquid,%20either%20their%20juices%20or%20a%20syrup.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex flex-row justify-content-center">
+        <a href="def.html"><button class="custom-button">Go Back</button></a>
+    </div>
+</body>
+</html>

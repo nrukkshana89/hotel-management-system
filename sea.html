@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish & Sea Foods</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #d0b200;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .menu-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .menu-item h3 {
+            color: #d0b200;
+        }
+        .menu-item p {
+            color: #555;
+        }
+        .image{
+            width: 30%;
+            height: 50%;
+        }
+        .custom-outline-button {
+  color: #d0b200;
+  background-color: transparent;
+  width: 130px;
+  height: 45px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #d0b200;
+  border-radius: 8px;
+}
+.custom-button{
+    color: white;
+  background-color: #d0b200;
+  width: 130px;
+  height: 45px;
+  border-width: 0;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Fish & Sea Foods</h1>
+        <div class="menu">
+            <div class="menu-item">
+                <img class="image" src="https://i0.wp.com/savorytales.com/wp-content/uploads/2022/03/IMG_6213-3-scaled.jpg?w=1200&ssl=1" alt="Fish Pakora">
+                <h3>Fish Pakora</h3>
+                <p>Fish Pakora are a pakora variety from Indian cuisine where boneless fish is marinated and batter fried to crispy perfection.</p>
+                <a href="cart.html?name=Fish%20Pakora&price=350&description=Fish%20Pakora%20are%20a%20pakora%20variety%20from%20Indian%20cuisine%20where%20boneless%20fish%20is%20marinated%20and%20batter%20fried%20to%20crispy%20perfection.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI9aNawBQ5AuNbJA689MGVPfw60uH6gJ9afw&s" alt="Prawn Curry">
+                <h3>Prawn Curry</h3>
+                <p>This Prawn Curry or Prawn Masala is a fragrant, rich and pretty simple curry that's laced with beautiful seafood aromatics. Served with basmati rice.</p>
+                <a href="cart.html?name=Prawn%20Curry&price=390&description=This%20Prawn%20Curry%20or%20Prawn%20Masala%20is%20a%20fragrant,%20rich%20and%20pretty%20simple%20curry%20that's%20laced%20with%20beautiful%20seafood%20aromatics.%20Served%20with%20basmati%20rice.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://www.licious.in/blog/wp-content/uploads/2019/06/Sweet-Chilli-Lime-Prawns.jpg" alt="Chilli Prawns">
+                <h3>Chilli Prawns</h3>
+                <p> Chilli Prawn also known as Chili Shrimp is a popular Asian dish where crisp fried prawns are tossed in a spicy, hot, sweet and tangy chili sauce.</p>
+                <a href="cart.html?name=Chilli%20Prawns&price=410&description=Chilli%20Prawn%20also%20known%20as%20Chili%20Shrimp%20is%20a%20popular%20Asian%20dish%20where%20crisp%20fried%20prawns%20are%20tossed%20in%20a%20spicy,%20hot,%20sweet%20and%20tangy%20chili%20sauce.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+            <div class="menu-item">
+                <img class="image" src="https://dastylishfoodie.com/wp-content/uploads/2020/01/ACD5FD24-19D2-4295-9998-77A81AAB2E6A-scaled.jpg" alt="Shrimp Tikka Masala">
+                <h3>Shrimp Tikka Masala</h3>
+                <p>This ultra creamy Shrimp Tikka Masala Recipe is filled with tender and plump shrimp in a luscious and rich spiced tomato sauce.</p>
+                <a href="cart.html?name=Shrimp%20Tikka%20Masala&price=450&description=This%20ultra%20creamy%20Shrimp%20Tikka%20Masala%20Recipe%20is%20filled%20with%20tender%20and%20plump%20shrimp%20in%20a%20luscious%20and%20rich%20spiced%20tomato%20sauce.">
+                    <button class="custom-outline-button">Add to Cart</button>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="d-flex flex-row justify-content-center">
+        <a href="def.html"><button class="custom-button">Go Back</button></a>
+    </div>
+</body>
+</html>
